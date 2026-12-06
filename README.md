@@ -14,6 +14,7 @@
 
 精简版安装器提供 Mod 管理器和随时存档。覆盖安装时会读取当前随时存档状态并保留其他已安装模块。安装后可在游戏的「设置 → Mod 管理器」中查看可用模块。
 
+- [下载安装器 v1.3.1](https://github.com/wegenerx/annihilated-mods/releases/tag/v1.3.1)
 - [构建与部署](mod_001_mod_manager/README.md)
 - [一键安装说明](一键安装/使用说明.txt)
 
