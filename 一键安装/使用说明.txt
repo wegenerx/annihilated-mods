@@ -3,7 +3,7 @@ Mod 管理器 v1.3.1 · 随时存档 v3.4 · Windows x64 · Steam 构建 2684526
 
 下载
 GitHub Release：https://github.com/wegenerx/annihilated-mods/releases/tag/v1.3.1
-在 Release 的 Assets 里下载「勇者小队全灭了-Mod一键安装器-v1.3.1.exe」。
+在 Release 的 Assets 中下载 Annihilated-Mod-Setup-v1.3.1.exe。本地中文名「勇者小队全灭了-Mod一键安装器-v1.3.1.exe」与它是同一个安装器。
 SHA-256：55AA9CBED6A96539848829C0A2C0F65454AA54CBA89FB9BBD2B75AD34968BFA5
 
 首次安装
@@ -28,4 +28,4 @@ files.tsv 记录新增、替换和移除的文件。before 目录留存替换或
 项目源码：https://github.com/wegenerx/annihilated-mods
 BepInEx 官方构建：https://builds.bepinex.dev/projects/bepinex_be
 BepInEx 对应源码：https://github.com/BepInEx/BepInEx/tree/dbc82f05b8ea34833de5b6a723eb60dd8398e0b1
-第三方许可见同一 Release 的 Third-Party-Notices.zip。
+第三方许可见同一 Release 的 Third-Party-Notices.rar。
