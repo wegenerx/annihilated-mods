@@ -1,0 +1,19 @@
+# Local builds and installers
+*.dll
+*.exe
+*.pdb
+*.zip
+*.nson
+**/bin/
+**/obj/
+**/__pycache__/
+*.py[cod]
+
+# Local third-party packages, loader state and backups
+/fork_001_no_qte/
+/一键安装/第三方许可/
+/BepInEx/
+/dotnet/
+/temp_backup/
+/Saves/
+/Saves_backup/
